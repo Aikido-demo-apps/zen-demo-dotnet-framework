@@ -25,7 +25,7 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
     <AutoUnifyAssemblyReferences>true</AutoUnifyAssemblyReferences>
-    <AikidoZenDotNetFrameworkVersion>1.4.0</AikidoZenDotNetFrameworkVersion>
+    <AikidoZenDotNetFrameworkVersion>1.4.1</AikidoZenDotNetFrameworkVersion>
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
   </PropertyGroup>
